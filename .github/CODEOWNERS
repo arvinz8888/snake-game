@@ -1,0 +1,7 @@
+# P0 占位：把 @your-github-handle 替换成仓库所有者（bootstrap.sh 会做）。
+# 只列敏感路径，不要写 `*`，否则 docs 自动合并会被“等 owner review”卡住。
+
+/src/                   @your-github-handle
+/docs/adr/              @your-github-handle
+/.github/               @your-github-handle
+/SECURITY.md            @your-github-handle
